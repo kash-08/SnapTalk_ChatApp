@@ -2,4 +2,11 @@
 <resources>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+    <color name="colorOnPrimary">#2C2C3C</color>
+    <color name="colorPrimary">#25252A</color>
+    <color name="input_box_bg">#242632</color>
+    <color name="input_box_stroke">#2E3142</color>
+    <color name="input_hint">#8A8FA3</color>
+    <color name="input_text">#FFFFFF</color>
+
 </resources>
