@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "974673156422",
+    "project_id": "snaptalk-82b83",
+    "storage_bucket": "snaptalk-82b83.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:974673156422:android:e8c18e40a8a47d9c8ead47",
+        "android_client_info": {
+          "package_name": "com.company.snaptalk"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyClIv36aYrjN36_OMgL5V4i7eEPpqE0HH8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
